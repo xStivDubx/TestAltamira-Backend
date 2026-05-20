@@ -1,0 +1,332 @@
+{
+  "info": {
+    "_postman_id": "90923b3f-42f8-44f3-9f7a-5ebfc45e0aee",
+    "name": "test-altamira",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20886779"
+  },
+  "item": [
+    {
+      "name": "ticket",
+      "item": [
+        {
+          "name": "get ticket by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:7077/api/ticket/5",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7077",
+              "path": [
+                "api",
+                "ticket",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getall",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:7077/api/ticket/5",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7077",
+              "path": [
+                "api",
+                "ticket",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "listar filtros",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:7077/api/ticket/filtrar?estado=ABIERTO&idAplicacion=4&prioridad=ALTA&pagina=1&tamanoPagina=10&ordenarPor=fecha&direccionOrden=desc",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7077",
+              "path": [
+                "api",
+                "ticket",
+                "filtrar"
+              ],
+              "query": [
+                {
+                  "key": "estado",
+                  "value": "ABIERTO"
+                },
+                {
+                  "key": "idAplicacion",
+                  "value": "4"
+                },
+                {
+                  "key": "prioridad",
+                  "value": "ALTA"
+                },
+                {
+                  "key": "pagina",
+                  "value": "1"
+                },
+                {
+                  "key": "tamanoPagina",
+                  "value": "10"
+                },
+                {
+                  "key": "ordenarPor",
+                  "value": "fecha"
+                },
+                {
+                  "key": "direccionOrden",
+                  "value": "desc"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "listar filtros - fechas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:7077/api/ticket/filtrar?estado=ABIERTO&idAplicacion=4&prioridad=ALTA&fechaInicio=2026-05-16&fechaFin=2026-05-21&pagina=1&tamanoPagina=10&ordenarPor=fecha&direccionOrden=desc",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7077",
+              "path": [
+                "api",
+                "ticket",
+                "filtrar"
+              ],
+              "query": [
+                {
+                  "key": "estado",
+                  "value": "ABIERTO"
+                },
+                {
+                  "key": "idAplicacion",
+                  "value": "4"
+                },
+                {
+                  "key": "prioridad",
+                  "value": "ALTA"
+                },
+                {
+                  "key": "fechaInicio",
+                  "value": "2026-05-16"
+                },
+                {
+                  "key": "fechaFin",
+                  "value": "2026-05-21"
+                },
+                {
+                  "key": "pagina",
+                  "value": "1"
+                },
+                {
+                  "key": "tamanoPagina",
+                  "value": "10"
+                },
+                {
+                  "key": "ordenarPor",
+                  "value": "fecha"
+                },
+                {
+                  "key": "direccionOrden",
+                  "value": "desc"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "save",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"titulo\": \"test11\",\r\n  \"descripcion\": \"string\",\r\n  \"tipo\": \"incidente\",\r\n  \"prioridad\": \"alta\",\r\n  \"idAplicacion\": 4,\r\n  \"idUsuarioCreador\": 5,\r\n  \"idUsuarioAsignado\": 4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://localhost:7077/api/ticket",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7077",
+              "path": [
+                "api",
+                "ticket"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update ticket",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"titulo\": \"test2\",\r\n  \"descripcion\": \"string-cambiando\",\r\n  \"tipo\": \"incidente\",\r\n  \"prioridad\": \"alta\",\r\n  \"idAplicacion\": 5,\r\n  \"idUsuarioCreador\": 5,\r\n  \"idUsuarioAsignado\": 4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://localhost:7077/api/ticket/5",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7077",
+              "path": [
+                "api",
+                "ticket",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "actualizar estado",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"idUsuario\": 4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://localhost:7077/api/ticket/5/estado",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7077",
+              "path": [
+                "api",
+                "ticket",
+                "5",
+                "estado"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "comentarios",
+      "item": [
+        {
+          "name": "get all comentarios",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:7077/api/ticketComentario",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7077",
+              "path": [
+                "api",
+                "ticketComentario"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all comentarios Copy",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:7077/api/ticketComentario/11",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7077",
+              "path": [
+                "api",
+                "ticketComentario",
+                "11"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "save comentario",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"idTicket\": 11,\r\n  \"idUsuario\": 5,\r\n  \"comentario\": \"test 2\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://localhost:7077/api/ticketComentario",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7077",
+              "path": [
+                "api",
+                "ticketComentario"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
