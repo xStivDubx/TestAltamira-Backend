@@ -1,0 +1,6 @@
+@TestAltamira_HostAddress = http://localhost:5062
+
+GET {{TestAltamira_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
